@@ -1,6 +1,6 @@
 ## Overview
 
-This library is made to perform gnomonic projections from a entire equirectangular panorama mapping to extract rectlinear mappings and the inverted operation. It also ensure gnomonic reprojection of specific tiles of the equirectangular mapping to retrieve rectilinear mapping of the desired tile. It also comes with interpolation methods of order two, four and six, insuring fast or high quality results.
+This library is made to perform gnomonic projections from a entire equirectangular panorama mapping to extract rectlinear mappings and the inverted operation. It also ensure gnomonic reprojection of specific tiles of the equirectangular mapping to retrieve rectilinear mapping of the desired tile.
 
 ## Presentation
 
@@ -8,12 +8,12 @@ The following pages give access to the presentation of the main algorithms imple
 
 Presentation : projections
 
-[Equirectangular to rectilinear mapping projection](Equirectangular to rectilinear) <br>
-[Rectilinear to equirectangular mapping projection](rectilinear to equirectangular)
+* [Equirectangular to rectilinear](Equirectangular to rectilinear)
+* [Rectilinear to equirectangular](rectilinear to equirectangular)
 
-The links below are related to the provided interpolation methods : 
+Presentation : interpolation
 
-[Provided interpolation methods](Interpolation methods)
+* [Interpolation methods](Interpolation methods)
 
 ## Dependencies and compilation
 
