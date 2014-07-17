@@ -1,4 +1,4 @@
-## Presentation
+## Overview
 
 For each function that performs a projection, the interpolation method it use has to be given as parameter. Three interpolation methods are provided by the library. The first one is a fast order two interpolation method that provide bilinear interpolation. The second one is a order four bicubic interpolation method for quality preservation without inducing a too heavy computation load. The last one is a order six interpolation method that ensure an high fidelity of the result but induce more computation load.
 
