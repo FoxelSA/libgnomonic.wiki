@@ -4,7 +4,7 @@ This library is made to perform gnomonic projections from a entire equirectangul
 
 ## Presentation
 
-The following pages give access to the presentation of the main algorithms implemented in the library. The following links are related to projection algorithms : 
+The following pages give access to the presentation of the main algorithms implemented in the library.
 
 Presentation : projections
 
