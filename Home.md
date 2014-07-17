@@ -6,6 +6,8 @@ This library is made to perform gnomonic projections from a entire equirectangul
 
 The following pages give access to the presentation of the main algorithms implemented in the library. The following links are related to projection algorithms : 
 
+Presentation : projections
+
 [Equirectangular to rectilinear mapping projection](Equirectangular to rectilinear) <br>
 [Rectilinear to equirectangular mapping projection](rectilinear to equirectangular)
 
