@@ -1,4 +1,4 @@
-## Presentation
+## Overview
 
 The equirectangular to rectlinear functions allow to create rectilinear mapping from entire or partial equirectangular mapping. Two main functions are proposed by the library. The first one create rectilinear mapping from an entire equirectangular mapping when the second one wait a tile of the equirectangular mapping for rectilinear tile extraction.
 
