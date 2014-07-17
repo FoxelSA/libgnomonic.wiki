@@ -1,4 +1,4 @@
-## Presentation
+## Overview
 
 The rectilinear to equirectangular mapping projection functions allow to reproject a rectilinear mapping back into the equirectangular mapping. This functionality is especially useful for edition of equirectangular projected panorama. It provides the possibility to edit such mapping working on rectilinear mapping that remove distortions appearing on panorama due to their specific representation.
 
