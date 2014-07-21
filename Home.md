@@ -11,10 +11,6 @@ Presentation : projections
 * [Equirectangular to rectilinear](Equirectangular to rectilinear)
 * [Rectilinear to equirectangular](rectilinear to equirectangular)
 
-Presentation : interpolation
-
-* [Interpolation methods](Interpolation methods)
-
 ## Dependencies and compilation
 
 The libgnomonic require the GNU gcc compiler and make to build the binaries. The documentation is generate using doxygen through make.
