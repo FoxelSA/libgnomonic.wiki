@@ -15,6 +15,11 @@ Presentation : projections
 
 The libgnomonic require the GNU gcc compiler and make to build the binaries. The documentation is generate using doxygen through make.
 
+After repository cloning, to retrieve sub-modules, use the commands : 
+
+	git submodule init
+	git submodule update
+
 To build the binaries using make, use the command : 
 
 	make clean && make all
