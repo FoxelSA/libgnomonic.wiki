@@ -20,10 +20,6 @@ Presentation : transformations
 
 The libgnomonic comes with the following dependencies : 
 
-## Dependencies
-
-The libgnomonic library depends on the following softwares and libraries.
-
 *   __libinter__ provided as sub-module<br />
     <[https://github.com/FoxelSA/libinter](https://github.com/FoxelSA/libinter)>
 
