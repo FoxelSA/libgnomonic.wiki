@@ -39,4 +39,4 @@ To build the binaries using make, use the command :
 
 	make clean && make all
 
-which compile automatically recursively the sub-modules. 
+which compile automatically recursively the sub-modules.
