@@ -23,3 +23,10 @@ The three following equirectangular mappings are obtained using a rotation of 45
 <p align="center">
 <img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/img/demo_equirectangular-rotz.jpg?raw=true"height="256" width="512"> 
 </p>
+
+The rotation transformation can apply multiple rotation angles at the same time. The following equirectangular mapping is obtained with a 45 degrees rotation along each unit vector : 
+
+<p align="center">
+<img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/img/demo_equirectangular-rotxyz.jpg?raw=true"height="256" width="512"> 
+</p>
+
