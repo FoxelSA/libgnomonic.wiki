@@ -3,3 +3,23 @@
 The equirectangular rotation transformation allows to apply three angle rotation, according to the three frame unit vectors, of the equirectangular mapping. This function is typically used when the camera that takes a panorama is not aligned with scene natural horizon in order to straighten it up.
 
 ## Demonstration
+
+To illustrate the rotation transformation, the following equirectangular mapping of a panorama obtain using an [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) camera _(copyright (c) Didier Mouron under CC BY-SA license)_ : 
+
+<p align="center">
+<img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/img/demo_equirectangular.jpeg?raw=true"height="256" width="512"> 
+</p>
+
+The three following equirectangular mappings are obtained using a rotation of 45 degrees along the ''x'' axis, along the ''y'' axis and along the ''z'' axis, respectively : 
+
+<p align="center">
+<img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/img/demo_equirectangular-rotx.jpg?raw=true"height="256" width="512"> 
+</p>
+
+<p align="center">
+<img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/img/demo_equirectangular-roty.jpg?raw=true"height="256" width="512"> 
+</p>
+
+<p align="center">
+<img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/img/demo_equirectangular-rotz.jpg?raw=true"height="256" width="512"> 
+</p>
