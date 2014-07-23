@@ -26,8 +26,6 @@ Documentation is build using doxygen :
 
 * __doxygen__ <[doxygen](http://www.stack.nl/~dimitri/doxygen/)>
 
-
-
 ## Compilation
 
 To update libgnomonic sub-modules, use the command : 
