@@ -20,11 +20,11 @@ Presentation : transformations
 
 The libgnomonic comes with the following dependencies : 
 
-* __libinter__ - provided as sub-module <[libinter repository](https://github.com/FoxelSA/libinter)>
+* __libinter__ <[libinter repository](https://github.com/FoxelSA/libinter)> - provided as sub-module
 
 Documentation is build using doxygen : 
 
-* __doxygen__ - <[doxygen](http://www.stack.nl/~dimitri/doxygen/)>
+* __doxygen__ <[doxygen](http://www.stack.nl/~dimitri/doxygen/)>
 
 
 
