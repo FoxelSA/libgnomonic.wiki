@@ -31,12 +31,12 @@ When documentation is generated, the previous one is preliminary removed.
 
 ## Compilation
 
-To build libgnomonic, initialize  
-
-To initialize library sub-modules, use the command : 
+To update libgnomonic sub-modules, use the command : 
 
 	git submodule update --init --recursive
 
 To build the binaries using make, use the command : 
 
 	make clean && make all
+
+which compile automatically recursively the sub-modules. 
