@@ -4,7 +4,7 @@ The equirectangular tile to rectilinear gnomonic projection algorithm inherit of
 
 ## Demonstration
 
-To illustrate the process, we consider the following equirectangular mapping of a panoram taken using an [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) camera _(copyright (c) Didier Mouron under CC BY-SA license)_ : 
+To illustrate the process, we consider the following equirectangular mapping of a panoram taken using an Eyesis4Pi camera _(copyright (c) Didier Mouron under CC BY-SA license)_ : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/img/demo_equirectangular.jpeg?raw=true"height="256" width="512"> 
