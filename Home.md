@@ -20,14 +20,13 @@ Presentation : transformations
 
 The libgnomonic comes with the following dependencies : 
 
-*   __libinter__ - provided as sub-module <br />
-    <[https://github.com/FoxelSA/libinter](https://github.com/FoxelSA/libinter)>
+* __libinter__ - provided as sub-module <[libinter repository](https://github.com/FoxelSA/libinter)>
 
-The documentation is generated using [doxygen](http://www.stack.nl/~dimitri/doxygen/). To generate the documentation, use the command : 
+Documentation is build using doxygen : 
 
-	make documentation
+* __doxygen__ - <[doxygen](http://www.stack.nl/~dimitri/doxygen/)>
 
-When documentation is generated, the previous one is preliminary removed.
+
 
 ## Compilation
 
@@ -39,4 +38,8 @@ To build the binaries using make, use the command :
 
 	make clean && make all
 
-which compile automatically and recursively the sub-modules.
+which compile automatically and recursively the sub-modules. To generate the documentation, use the command : 
+
+	make documentation
+
+When documentation is generated, the previous one is preliminary removed.
