@@ -19,7 +19,7 @@ a first rectilinear image obtained through gnomonic projection and using bicubic
 Considering the same equirectangular mapping and a different line of seight as gnomonic projection parameter, different rectilinear mapping can be obtained as shown by the following image :
 
 <p align="center">
-<img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/img/demo_eqrtile.jpg?raw=true"height="256" width="256"> 
+<img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/img/demo_gnomonic-2.jpg?raw=true"height="256" width="256"> 
 </p>
 
 Using different parameters for angular apperture, line of seight and ratio, every rectilinear mapping can be obtained considering a given equirectangular mapping.
