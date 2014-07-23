@@ -12,6 +12,10 @@ Presentation : projections
 * [Rectilinear to equirectangular](rectilinear to equirectangular)
 * [Equirectangular tile to rectilinear](Equirectangular tile to rectilinear)
 
+Presentation : transformations
+
+* [Equirectangular rotation](Equirectangular rotation)
+
 ## Dependencies and compilation
 
 The libgnomonic require the GNU gcc compiler and make to build the binaries. The documentation is generate using doxygen through make.
