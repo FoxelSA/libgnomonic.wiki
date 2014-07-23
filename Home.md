@@ -29,8 +29,6 @@ This program depends on the following software and libraries.
 
 The documentation is generated using [doxygen](http://www.stack.nl/~dimitri/doxygen/). To generate the documentation, use the command : 
 
-To generate the documentation, use the command : 
-
 	make documentation
 
 When documentation is generated, the previous one is preliminary removed.
