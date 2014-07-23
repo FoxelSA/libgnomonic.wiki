@@ -2,6 +2,12 @@
 
 The equirectangular rotation transformation allows to apply three angle rotation, according to the three frame unit vectors, of the equirectangular mapping. This function is typically used when the camera that takes a panorama is not aligned with scene natural horizon in order to straighten it up.
 
+The applied rotation transform brings the original panorama on the rotated one using the following expression : considering the three rotation matrices associated to the basic vectors, the rotation transform is given by :
+
+	R(x,y,z) = R_z(z) R_y(y) R_x(x)
+
+The x and y basis vectors are coplanar with the equirectangular horizon plane of the original mapping and x is pointing toward the equirectangle mapping left edge, when the y one point the last quarter of the mapping.
+
 ## Demonstration
 
 To illustrate the rotation transformation, the following equirectangular mapping of a panorama obtain using an [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) camera _(copyright (c) Didier Mouron under CC BY-SA license)_ : 
