@@ -10,7 +10,7 @@ To illustrate the rotation transformation, the following equirectangular mapping
 <img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/img/demo_equirectangular.jpeg?raw=true"height="256" width="512"> 
 </p>
 
-The three following equirectangular mappings are obtained using a rotation of 45 degrees along the '''x''' axis, along the '''y''' axis and along the '''z''' axis, respectively : 
+The three following equirectangular mappings are obtained using a rotation of 45 degrees along the **x** axis, along the **y** axis and along the **z** axis, respectively : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/img/demo_equirectangular-rotx.jpg?raw=true"height="256" width="512"> 
