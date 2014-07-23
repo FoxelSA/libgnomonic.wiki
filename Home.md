@@ -16,9 +16,28 @@ Presentation : transformations
 
 * [Equirectangular rotation](Equirectangular rotation)
 
-## Dependencies and compilation
+## Dependencies
 
-The libgnomonic require the GNU gcc compiler and make to build the binaries. Library dependencies can be found in the [copyright](https://github.com/FoxelSA/libgnomonic/blob/master/COPYRIGHT.md) file. The documentation is generate using doxygen through make.
+The libgnomonic comes with the following dependencies : 
+
+## Dependencies
+
+This program depends on the following software and libraries.
+
+*   __libinter__ provided as sub-module<br />
+    <[https://github.com/FoxelSA/libinter](https://github.com/FoxelSA/libinter)>
+
+The documentation is generated using [doxygen](http://www.stack.nl/~dimitri/doxygen/). To generate the documentation, use the command : 
+
+To generate the documentation, use the command : 
+
+	make documentation
+
+When documentation is generated, the previous one is preliminary removed.
+
+## Compilation
+
+To build libgnomonic binary files, follow the procedure : 
 
 To initialize library sub-modules, use the command : 
 
@@ -27,9 +46,3 @@ To initialize library sub-modules, use the command :
 To build the binaries using make, use the command : 
 
 	make clean && make all
-
-To generate the documentation, use the command : 
-
-	make documentation
-
-When documentation is generated, the previous one is preliminary removed.
