@@ -22,7 +22,7 @@ The libgnomonic comes with the following dependencies :
 
 ## Dependencies
 
-This program depends on the following software and libraries.
+The libgnomonic library depends on the following softwares and libraries.
 
 *   __libinter__ provided as sub-module<br />
     <[https://github.com/FoxelSA/libinter](https://github.com/FoxelSA/libinter)>
@@ -35,7 +35,7 @@ When documentation is generated, the previous one is preliminary removed.
 
 ## Compilation
 
-To build libgnomonic binary files, follow the procedure : 
+To build libgnomonic, initialize  
 
 To initialize library sub-modules, use the command : 
 
