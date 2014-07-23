@@ -24,7 +24,7 @@ The libgnomonic comes with the following dependencies :
 
 Documentation is build using doxygen : 
 
-* __doxygen__ <[doxygen site](http://www.stack.nl/~dimitri/doxygen/)>
+* __doxygen__ <[doxygen website](http://www.stack.nl/~dimitri/doxygen/)>
 
 ## Compilation
 
