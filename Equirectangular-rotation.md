@@ -40,3 +40,4 @@ The rotation transformation can apply multiple rotation angles at the same time.
 <img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/img/demo_equirectangular-rotxyz.jpg?raw=true"height="256" width="512"> 
 </p>
 
+One as to keep in mind that such transformation, even considering a high order interpolation method, has effect on the image. Successive transformations decrease the quality of the image.
