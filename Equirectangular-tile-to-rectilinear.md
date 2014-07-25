@@ -24,4 +24,4 @@ Using the equirectangular tile to rectilinear gnomonic projection algorithm, the
 <img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/img/demo_gnomonic-9.jpg?raw=true"height="256" width="256">
 </p>
 
-The gnomonic projection is performed assuming hypothesis that come from the specificities of the Eyesis4Pi camera data processing and shall not be considered as a general projection algorithm.
+The gnomonic projection is performed assuming hypothesis that come from the specificities of the Eyesis4Pi camera data processing and should not be considered as a general projection algorithm.
