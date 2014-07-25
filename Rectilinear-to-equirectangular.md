@@ -4,7 +4,7 @@ The rectilinear to equirectangular mapping projection functions allow to reproje
 
 ## Demonstration
 
-To illustrate the functionality offered by the library, we consider the following entire equirectangular mapping of a panorama _(copyright (c) Didier Mouron under CC BY-SA license)_ : 
+To illustrate the functionality offered by the library, we consider the following entire equirectangular mapping of a panorama [_(copyright (c) Didier Mouron under CC BY-SA license)_](http://totm.ch/) : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/img/demo_equirectangular.jpeg?raw=true"height="256" width="512"> 
