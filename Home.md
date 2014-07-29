@@ -1,4 +1,4 @@
-## Overview
+## Overview - libgnomonic 0.1 (v0.1)
 
 This library is made to perform gnomonic projections from a entire equirectangular panorama mapping to extract rectlinear mappings and the inverted operation. It also ensure gnomonic reprojection of specific tiles of the equirectangular mapping to retrieve rectilinear mapping of the desired tile.
 
