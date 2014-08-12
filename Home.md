@@ -24,7 +24,7 @@ The libgnomonic current release is 0.1 (v0.1). The master branch contains the be
 
 The libgnomonic comes with the following dependencies : 
 
-* __libinter__ <[libinter repository](https://github.com/FoxelSA/libinter)> (provided as sub-module)
+* __libinter 0.1 (v0.1)__ <[libinter repository](https://github.com/FoxelSA/libinter/tree/v0.1)> (provided as sub-module)
 
 Documentation is build using doxygen : 
 
