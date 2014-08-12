@@ -16,6 +16,10 @@ Presentation : transformations
 
 * [Equirectangular rotation](Equirectangular rotation)
 
+## Development
+
+The libgnomonic current release is 0.1 (v0.1). The master branch contains the beta 0.2 version. Read the [development page](Development) for more information and documentation about the current state of the master branch.
+
 ## Dependencies
 
 The libgnomonic comes with the following dependencies : 
