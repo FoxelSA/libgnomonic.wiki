@@ -6,4 +6,7 @@ This page gives access to development history. It gives the added features accor
 
 **Beta 0.1 - Released 0.1 (v0.1)**
 
-Addition : [2D C(0) class methods](2D C(0) class methods)
+Addition : [Equirectangular to rectilinear](Equirectangular to rectilinear) <br>
+Addition : [Rectilinear to equirectangular](rectilinear to equirectangular) <br>
+Addition : [Equirectangular tile to rectilinear](Equirectangular tile to rectilinear) <br>
+Addition : [Equirectangular rotation](Equirectangular rotation) <br>
