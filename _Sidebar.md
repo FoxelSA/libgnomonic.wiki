@@ -12,8 +12,8 @@
  * [Equirectangular rotation](Equirectangular rotation)
 
 
-&nbsp; Development : 
+&nbsp; Development : logs
 
- * [Development page](Development)
+ * [Development logs](Development)
 
 <br>
