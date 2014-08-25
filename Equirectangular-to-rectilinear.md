@@ -16,11 +16,11 @@ a first rectilinear image obtained through gnomonic projection and using bicubic
 <img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/img/demo_gnomonic-1.jpg?raw=true"height="256" width="256">
 </p>
 
-Considering the same equirectangular mapping and a different line of seight as gnomonic projection parameter, different rectilinear mapping can be obtained as shown by the following image :
+Considering the same equirectangular mapping and a different line of sight as gnomonic projection parameter, different rectilinear mapping can be obtained as shown by the following image :
 
 <p align="center">
 <img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/img/demo_gnomonic-2.jpg?raw=true"height="256" width="256"> 
 </p>
 
-Using different parameters for angular apperture, line of seight and ratio, every rectilinear mapping can be obtained considering a given equirectangular mapping.
+Using different parameters for angular aperture, line of sight and ratio, every rectilinear mapping can be obtained considering a given equirectangular mapping.
 
