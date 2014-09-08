@@ -12,7 +12,7 @@ The following image is provided by the data processing of an Eyesis4Pi mounted o
 <img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/img/demo_uncentered-eqrtile-to-rect-eqr.jpg?raw=true"height="256">
 </p>
 
-and considering the specific camera calibration quantities the following rectilinear image is obtained : 
+Considering the specific camera calibration quantities provided to the projection algorithm, the following rectilinear image is obtained : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/img/demo_uncentered-eqrtile-to-rect-rect.jpg?raw=true"height="256">
