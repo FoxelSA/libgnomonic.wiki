@@ -22,4 +22,4 @@ Using the equirectangular tile to rectilinear gnomonic projection algorithm, the
 <img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/img/demo_gnomonic-9.jpg?raw=true"height="256" width="256">
 </p>
 
-Because only a equirectangular tile is provided to the gnomonic projection, the rectlinear domain that have no correspondances in the equirectangular tile are filled with black pixels.
+Because only a equirectangular tile is provided to the gnomonic projection, the rectilinear domains that are outside of the given tile are filled using black pixels.
