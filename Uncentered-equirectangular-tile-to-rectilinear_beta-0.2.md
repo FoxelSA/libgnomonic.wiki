@@ -18,4 +18,4 @@ Considering the specific camera calibration quantities provided to the projectio
 <img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/img/demo_uncentered-eqrtile-to-rect-rect.jpg?raw=true"height="256">
 </p>
 
-The obtained images orientation can be different according to the sensor orientation according to the camera frame. Here, a rotation has been applied to retrieve a natural view of the secne.
+The obtained images orientation can be different according to the sensor orientation. Here, a rotation has been applied to retrieve a natural view of the secne.
