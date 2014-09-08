@@ -4,7 +4,7 @@ This page gives access to development history. It gives the added features accor
 
 **Beta 0.2 - Current (master)**
 
-Addition : [Uncentered equirectangular tile to rectilinear](Uncentered equirectangular tile to rectilinear_beta_0.2) <br>
+Addition : [Uncentered equirectangular tile to rectilinear](Uncentered equirectangular tile to rectilinear_beta 0.2) <br>
 Addition : [Image memory format](Image memory format_beta 0.2) (Width padding bytes management) <br>
 
 **Beta 0.1 - Released 0.1 (v0.1)**
