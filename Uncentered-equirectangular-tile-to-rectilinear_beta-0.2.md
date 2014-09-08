@@ -6,7 +6,7 @@ Considering the Eyesis4Pi data processing, the raw images coming from the sensor
 
 ## Demonstration
 
-Considering the following equirectangular tile coming from the data processing of one of the sensor of an Eyesis4Pi camera mounted on a car in the streets of Geneva : 
+The following image is provided by the data processing of an Eyesis4Pi mounted on a car in the streets of Geneva. The image is then a equirectangular mapping of one of the processed sensor images : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/img/demo_uncentered-eqrtile-to-rect-eqr.jpg?raw=true"height="256">
