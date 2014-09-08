@@ -1,6 +1,6 @@
 ## Overview
 
-The equirectangular tile to rectilinear gnomonic projection algorithm is able to compute rectilinear mapping from a single tile of an entirer equirectangular mapping. It performs a gnomonic reprojection taking into account that center of projection and images centers are aligned.
+The equirectangular tile to rectilinear gnomonic projection algorithm is able to compute rectilinear mapping from a single tile of an entire equirectangular mapping. It performs a gnomonic reprojection taking into account that center of projection and images centers are aligned.
 
 ## Demonstration
 
