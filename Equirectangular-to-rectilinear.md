@@ -4,7 +4,7 @@ The equirectangular to rectlinear functions allow to create rectilinear mapping 
 
 ## Demonstration
 
-We illustrate here the results obtained using the function considering a entire equirectangular mapping for rectilinear mapping extraction. Considering the following equirectangular mapping of a panorama [_(copyright (c) Didier Mouron under CC BY-SA license)_](http://totm.ch/) : 
+We illustrate here the results obtained using the function considering a entire equirectangular mapping for rectilinear mapping extraction. Considering the following equirectangular mapping of a panorama [_(copyright (c) Didier Mouron under CC BY-SA license)_](http://dreamsofmouron.com/) : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/img/demo_equirectangular.jpeg?raw=true"height="256" width="512"> 
