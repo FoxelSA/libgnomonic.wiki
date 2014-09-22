@@ -16,7 +16,7 @@ The considered equirectangular tile is extracted from the entire panorama as the
 <img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/img/demo_eqrtile.jpg?raw=true"height="256" width="256">
 </p>
 
-Using the equirectangular tile to rectilinear gnomonic projection algorithm on the example tile, the following rectiliear image is obtained : 
+Using the equirectangular tile to rectilinear gnomonic projection algorithm on the example tile, the following rectilinear image is obtained : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/img/demo_gnomonic-9.jpg?raw=true"height="256" width="256">
