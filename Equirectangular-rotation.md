@@ -10,7 +10,7 @@ The **x** and **y** basis vectors are coplanar with the equirectangular horizon 
 
 ## Demonstration
 
-To illustrate the rotation transformation, the following equirectangular mapping of a panorama obtain using an [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) camera [_(copyright (c) Didier Mouron under CC BY-SA license)_](http://totm.ch/) : 
+To illustrate the rotation transformation, the following equirectangular mapping of a panorama obtained using an [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) camera [_(copyright (c) Didier Mouron under CC BY-SA license)_](http://totm.ch/) : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/img/demo_equirectangular.jpeg?raw=true"height="256" width="512"> 
