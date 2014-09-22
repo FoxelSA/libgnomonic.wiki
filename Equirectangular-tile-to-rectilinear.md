@@ -6,7 +6,7 @@ Considering the Eyesis4Pi data processing, the raw images coming from the sensor
 
 ## Demonstration
 
-To illustrate the process, we consider the following equirectangular mapping of a panorama taken using an Eyesis4Pi camera [_(copyright (c) Didier Mouron under CC BY-SA license)_](http://totm.ch/) : 
+To illustrate the process, we consider the following equirectangular mapping of a panorama taken using an Eyesis4Pi camera [_(copyright (c) Didier Mouron under CC BY-SA license)_](http://dreamsofmouron.com/) : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/img/demo_equirectangular.jpeg?raw=true"height="256" width="512"> 
