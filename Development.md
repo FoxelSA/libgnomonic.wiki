@@ -10,7 +10,8 @@ Addition : [Image memory format](Image memory format_beta 0.2) (Width padding by
 
 **Beta 0.1 - Released 0.1 (v0.1)**
 
-Addition : [Equirectangular to rectilinear](Equirectangular to rectilinear) <br>
-Addition : [Rectilinear to equirectangular](rectilinear to equirectangular) <br>
-Addition : [Equirectangular tile to rectilinear](Equirectangular tile to rectilinear) <br>
-Addition : [Equirectangular rotation](Equirectangular rotation) <br>
+Document : [Home page of release 0.1 (v0.1)](Home) <br>
+Addition : Equirectangular to rectilinear <br>
+Addition : Rectilinear to equirectangular <br>
+Addition : Equirectangular tile to rectilinear <br>
+Addition : Equirectangular rotation
