@@ -32,16 +32,18 @@ Documentation is build using doxygen :
 
 ## Compilation
 
-To update libgnomonic sub-modules, use the command : 
+To clone the repository, use the command : 
 
-	git submodule update --init --recursive
+    git clone git@github.com:FoxelSA/libgnomonic.git --recursive
+    cd libgnomonic
+    git checkout v0.1
 
 To build the binaries using make, use the command : 
 
-	make clean && make all
+    make clean && make all
 
-which compile automatically and recursively the sub-modules. To generate the documentation, use the command : 
+To generate the documentation, use the command : 
 
-	make documentation
+    make documentation
 
 When documentation is generated, the previous one is preliminary removed.
