@@ -7,20 +7,19 @@ The equirectangular to rectlinear functions allow to create rectilinear mapping 
 We illustrate here the results obtained using the function considering a entire equirectangular mapping for rectilinear mapping extraction. Considering the following equirectangular mapping of a panorama [_(copyright (c) Didier Mouron under CC BY-SA license)_](http://dreamsofmouron.com/) : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/img/demo_equirectangular.jpeg?raw=true"height="256" width="512"> 
+<img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/image/release-v0_1/demo_equirectangular.jpeg?raw=true"height="256" width="512"> 
 </p>
 
 a first rectilinear image obtained through gnomonic projection and using bicubic interpolation is shown by the following image :
 
 <p align="center">
-<img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/img/demo_gnomonic-1.jpg?raw=true"height="256" width="256">
+<img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/image/release-v0_1/demo_gnomonic-1.jpg?raw=true"height="256" width="256">
 </p>
 
 Considering the same equirectangular mapping and a different line of sight as gnomonic projection parameter, different rectilinear mapping can be obtained as shown by the following image :
 
 <p align="center">
-<img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/img/demo_gnomonic-2.jpg?raw=true"height="256" width="256"> 
+<img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/image/release-v0_1/demo_gnomonic-2.jpg?raw=true"height="256" width="256"> 
 </p>
 
 Using different parameters for angular aperture, line of sight and ratio, every rectilinear mapping can be obtained considering a given equirectangular mapping.
-
