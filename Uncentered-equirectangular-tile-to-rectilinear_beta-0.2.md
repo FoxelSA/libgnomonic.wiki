@@ -9,13 +9,13 @@ Considering the Eyesis4Pi data processing, the raw images coming from the sensor
 The following image is provided by the data processing of an Eyesis4Pi mounted on a car in the streets of Geneva. The image is then a equirectangular mapping of one of the processed sensor images : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/image/release-v0_1/demo_uncentered-eqrtile-to-rect-eqr.jpg?raw=true"height="256">
+<img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/image/release-v0_2/demo_uncentered-eqrtile-to-rect-eqr.jpg?raw=true"height="256">
 </p>
 
 Considering the specific camera calibration quantities provided to the projection algorithm, the following rectilinear image is obtained : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/image/release-v0_1/demo_uncentered-eqrtile-to-rect-rect.jpg?raw=true"height="256">
+<img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/image/release-v0_2/demo_uncentered-eqrtile-to-rect-rect.jpg?raw=true"height="256">
 </p>
 
 The obtained images orientation can be different according to the sensor orientation. Here, a rotation has been applied to retrieve a natural view of the secne.
