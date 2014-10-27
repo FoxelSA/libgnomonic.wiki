@@ -5,5 +5,5 @@ This page gives the frame in which equirectangular mapping is interpreted in the
 ## Equirectangular mapping
 
 <p align="center">
-<img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/image/release-v0_2/frame.png?raw=true"width="512">
+<img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/image/release-v0_2/frame.png?raw=true"height="256">
 </p>
