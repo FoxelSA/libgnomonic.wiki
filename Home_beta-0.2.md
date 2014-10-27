@@ -16,6 +16,10 @@ Presentation : transformations
 
 * [Equirectangular rotation](Equirectangular rotation)
 
+In order to fit the library and its sub-modules requirements, bitmap memory format has to be respected as explained in the following page : 
+
+* [Image memory format](Image memory format)
+
 ## Development
 
 The libgnomonic current release is 0.1 (v0.1). The master branch contains the beta 0.2 version. Read the [development logs](Development) for more information and documentation about the current state of the master branch.
