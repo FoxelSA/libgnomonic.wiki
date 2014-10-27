@@ -11,3 +11,13 @@ Considering the sphere mapped by the considered equirectangular mappings, the fo
 </p>
 
 The equirectangular mapping of the sphere is provided through a bitmap structure that should have twice larger amount of pixel in the horizontal direction than in the elevation direction, fitting the mapping of the sphere. The extremity of the three dimensional frame __x__ vector is located at mid height of the mapping and contained in the first pixels column. The __y__ vector extremity is also located at mid height but contained in the pixels column at third quarter of the mapping horizon. The __z__ vector is obtained through cross product to retrive a direct frame.
+
+## Rectilinear mapping
+
+The rectilinear plane on which rectilinear mappings are built is always located as illustrated on the previous illustration. The focal length defines the distance to the origin of the mapped sphere and the intersection between __x__ direction and the rectilinear plane always defines the center of the gnomonic projection.
+
+The size of the recilinear image is set using its size in pixels and the size of pixels, assumed to be the same on both directions. Pixel size and focal length are usually asked in milimeters by the implemented algorithms.
+
+In order to select the desired part of the equirectangular mapping that is projected on the rectilinear plane, three rotation matrices are considered defined by the azimuth, the elevation and the roll angles. Considering a pixel in the rectilinear plane (x,y,z), part of the desired rectilinear image, the corresponding point of the equirectangular mapping is obtained using the transformation : 
+
+    (&phi;&theta) = T(Ry(elevation, Rz(azimuth, Rx(roll, P(x,y,z)))))
