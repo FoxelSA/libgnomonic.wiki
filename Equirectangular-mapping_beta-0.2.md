@@ -10,4 +10,4 @@ Considering the sphere mapped by the considered equirectangular mappings, the fo
 <img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/image/release-v0_2/frame.png?raw=true"width="512">
 </p>
 
-The equirectangular mapping, given by a bitmap structure that is twice larger than higher, is considered in its top-left corner two dimensional frame.
+The equirectangular mapping of the sphere is provided through a bitmap structure that should have twice larger amount of pixel in the horizontal direction than in the elevation direction, fitting the mapping of the sphere. The extremity of the three dimensional frame __x__ vector is located at mid height of the mapping and contained in the first pixels column. The __y__ vector extremity is also located at mid height but contained in the pixels column at third quarter of the mapping horizon. The __z__ vector is obtained through cross product to retrive a direct frame.
