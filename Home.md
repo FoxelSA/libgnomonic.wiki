@@ -34,7 +34,7 @@ Documentation is build using doxygen :
 
 To clone the repository, use the command : 
 
-    git clone git@github.com:FoxelSA/libgnomonic.git --recursive
+    git clone https://github.com/FoxelSA/libgnomonic.git --recursive
     cd libgnomonic
     git checkout v0.1
 
