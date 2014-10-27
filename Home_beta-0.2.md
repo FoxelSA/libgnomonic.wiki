@@ -18,7 +18,7 @@ Presentation : transformations
 
 In order to fit the library and its sub-modules requirements, bitmap memory format has to be respected as explained in the following page : 
 
-* [Image memory format](Image memory format)
+* [Image memory format](Image memory format_beta 0.2)
 
 ## Development
 
