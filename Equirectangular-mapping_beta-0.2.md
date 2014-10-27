@@ -20,4 +20,4 @@ The size of the recilinear image is set using its size in pixels and the size of
 
 In order to select the desired part of the equirectangular mapping that is projected on the rectilinear plane, three rotation matrices are considered defined by the azimuth, the elevation and the roll angles. Considering a pixel in the rectilinear plane (x,y,z), part of the desired rectilinear image, the corresponding point of the equirectangular mapping is obtained using the transformation : 
 
-    (&phi;&theta) = T(Ry(elevation, Rz(azimuth, Rx(roll, P(x,y,z)))))
+    (&phi;,&theta;) = T(Ry(elevation, Rz(azimuth, Rx(roll, P(x,y,z)))))
