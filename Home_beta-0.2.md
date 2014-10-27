@@ -17,6 +17,10 @@ Presentation : transformations
 
 * [Equirectangular rotation](Equirectangular rotation)
 
+The implemented algorithms follow the same representation of equirectangular mappings according to the frame in which is defined the manifold they map. The following page explains how is defined this representation : 
+
+* [Equirectangular mapping](Equirectangular mapping_beta 0.2)
+
 In order to fit the library and its sub-modules requirements, bitmap memory format has to be respected as explained in the following page : 
 
 * [Image memory format](Image memory format_beta 0.2)
