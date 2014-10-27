@@ -18,7 +18,7 @@ The rectilinear plane on which rectilinear mappings are built is always located 
 
 The size of the recilinear image is set using its size in pixels and the size of pixels, assumed to be the same on both directions. Pixel size and focal length are usually asked in milimeters by the implemented algorithms.
 
-In order to select the desired part of the equirectangular mapping that is projected on the rectilinear plane, three rotation matrices are considered defined by the azimuth, the elevation and the roll angles. Considering a pixel in the rectilinear plane _(x,y,z)_, part of the desired rectilinear image, the corresponding point of the equirectangular mapping is obtained using the transformation : 
+In order to select the desired part of the equirectangular mapping that is projected on the rectilinear plane, three rotation matrices are considered defined by the _azimuth_, the _elevation_ and the _roll_ angles. Considering a pixel in the rectilinear plane _(x,y,z)_, part of the desired rectilinear image, the corresponding point of the equirectangular mapping is obtained using the transformation : 
 
     (X,Y) = T(Ry(elevation, Rz(azimuth, Rx(roll, P(x,y,z)))))
 
