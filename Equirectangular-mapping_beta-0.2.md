@@ -4,7 +4,7 @@ This page gives the frame in which equirectangular mappings are interpreted in t
 
 ## Equirectangular mapping
 
-Considering the sphere mapped by the considered equirectangular mappings, the following images illustrates how the frame is set according to the sphere : 
+Considering the sphere mapped by the equirectangular mappings, the following image illustrates how the frame is set according to the sphere : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/image/release-v0_2/frame.png?raw=true"width="512">
