@@ -22,4 +22,4 @@ In order to select the desired part of the equirectangular mapping that is proje
 
     (X,Y) = T(Ry(elevation, Rz(azimuth, Rx(roll, P(x,y,z)))))
 
-where _(X,Y)_ are the pixel coordinates on the equirectangular mapping. The _P_ projection brings the point on the sphere along its radius. The _Rx_ rotates obtained point of the sphere around the __x__ vector with angle _roll_. The _Rz_ and _Ry_ do the same according to __z__ and __y__ and the angles _azimuth and elevation, respectively. The _T_ operator simply convert the angular position of the resulting point in equirectangular mapping pixel coordinates.
+where _(X,Y)_ are the pixel coordinates on the equirectangular mapping. The _P_ projection brings the point on the sphere along its radius. The _Rx_ rotates obtained point of the sphere around the __x__ vector with angle _roll_. The _Rz_ and _Ry_ do the same according to __z__ and __y__ and the angles _azimuth_ and _elevation_, respectively. The _T_ operator simply convert the angular position of the resulting point in equirectangular mapping pixel coordinates.
