@@ -27,11 +27,11 @@ In order to fit the library and its sub-modules requirements, bitmap memory form
 
 ## Development
 
-The libgnomonic current release is 0.2 (v0.2). The master branch contains the current beta version. Read the [development logs](Development) for more information and documentation about the current state of the master branch.
+The _libgnomonic_ current release is 0.2 (v0.2). The master branch contains the current beta version. Read the [development logs](Development) for more information and documentation about the current state of the master branch.
 
 ## Dependencies
 
-The libgnomonic comes with the following provided sub-modules : 
+The _libgnomonic_ comes with the following provided sub-modules : 
 
 * __libinter 0.2 (v0.2)__ <[libinter repository](https://github.com/FoxelSA/libinter/tree/v0.1)>
 
