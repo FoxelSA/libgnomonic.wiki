@@ -34,16 +34,16 @@ Documentation is build using doxygen :
 
 To clone the repository, use the command : 
 
-    git clone https://github.com/FoxelSA/libgnomonic.git --recursive
-    cd libgnomonic
-    git checkout v0.1
+    $ git clone https://github.com/FoxelSA/libgnomonic.git --recursive
+    $ cd libgnomonic
+    $ git checkout v0.1
 
 To build the binaries using make, use the command : 
 
-    make clean && make all
+    $ make clean && make
 
 To generate the documentation, use the command : 
 
-    make documentation
+    $ make documentation
 
 When documentation is generated, the previous one is preliminary removed.
