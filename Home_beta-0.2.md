@@ -46,7 +46,7 @@ To clone the repository, use the command :
 
 To build the binaries using make, use the command : 
 
-    $ make clean && make all [OPENMP=false]
+    $ make clean && make [OPENMP=false]
 
 To install or uninstall the binaries on the local computer, use the command : 
 
