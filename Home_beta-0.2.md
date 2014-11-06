@@ -31,7 +31,7 @@ The libgnomonic current release is 0.2 (v0.2). The master branch contains the cu
 
 ## Dependencies
 
-The libgnomonic comes with the following dependencies : 
+The libgnomonic comes with the following provided sub-modules : 
 
 * __libinter 0.2 (v0.2)__ <[libinter repository](https://github.com/FoxelSA/libinter/tree/v0.1)> (provided as sub-module)
 
