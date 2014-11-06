@@ -35,9 +35,7 @@ The libgnomonic comes with the following dependencies :
 
 * __libinter 0.2 (v0.2)__ <[libinter repository](https://github.com/FoxelSA/libinter/tree/v0.1)> (provided as sub-module)
 
-Documentation is build using doxygen : 
-
-* __doxygen__ <[doxygen website](http://www.stack.nl/~dimitri/doxygen/)>
+Documentation is build using doxygen.
 
 ## Compilation
 
