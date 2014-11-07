@@ -4,16 +4,16 @@ This page gives access to development history. It gives the added features accor
 
 **Beta 0.2 - Release 0.2 (v0.2)**
 
-Document : [Home page of release 0.2 (v0.2)](Home_beta 0.2) <br>
-Document : [Equirectangular mapping](Equirectangular mapping_beta 0.2) <br>
-Document : [Equirectangular tile to rectilinear](Equirectangular tile to rectilinear_beta 0.2) <br>
-Addition : [Uncentered equirectangular tile to rectilinear](Uncentered equirectangular tile to rectilinear_beta 0.2) <br>
-Addition : [Image memory format](Image memory format_beta 0.2) (Width padding bytes management) <br>
+* [Home page of release 0.2 (v0.2)](Home_beta 0.2) <br>
+* [Equirectangular mapping](Equirectangular mapping_beta 0.2) <br>
+* [Equirectangular tile to rectilinear](Equirectangular tile to rectilinear_beta 0.2) <br>
+* [Uncentered equirectangular tile to rectilinear](Uncentered equirectangular tile to rectilinear_beta 0.2) <br>
+* [Image memory format](Image memory format_beta 0.2) (Width padding bytes management) <br>
 
 **Beta 0.1 - Release 0.1 (v0.1)**
 
-Document : [Home page of release 0.1 (v0.1)](Home) <br>
-Addition : Equirectangular to rectilinear <br>
-Addition : Rectilinear to equirectangular <br>
-Addition : Equirectangular tile to rectilinear <br>
-Addition : Equirectangular rotation
+* [Home page of release 0.1 (v0.1)](Home) <br>
+* [Equirectangular to rectilinear](Equirectangular to rectilinear)
+* [Rectilinear to equirectangular](rectilinear to equirectangular)
+* [Equirectangular tile to rectilinear](Equirectangular tile to rectilinear)
+* [Equirectangular rotation](Equirectangular rotation)
