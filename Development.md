@@ -6,6 +6,7 @@ This page gives access to development history. It gives the added features docum
 
 * [Home page of release 0.2 (v0.2)](Home_beta 0.2)
 * [Equirectangular to rectilinear projection](Equirectangular to rectilinear projection_beta 0.2)
+* [Rectilinear to equirectangular projection](Rectilinear to equirectangular projection_beta 0.2)
 * [Equirectangular mapping rotation](Equirectangular mapping rotation_beta 0.2)
 * [Equirectangular mapping](Equirectangular mapping_beta 0.2)
 * [Image memory format](Image memory format_beta 0.2)
