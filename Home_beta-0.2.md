@@ -4,7 +4,7 @@ This library is made to perform gnomonic projections from a entire equirectangul
 
 ## Presentation
 
-The following pages give access to the presentation of the main features implemented in the library. Starting with the gnomonic and inverted gnomonic projection features, the following pages give demonstration of their results : 
+The following pages give access to the presentation of the main features implemented in the library. Starting with the gnomonic and inverted gnomonic projection features, the following pages give a demonstration of their results : 
 
 * [Equirectangular to rectilinear](Equirectangular to rectilinear)
 * [Rectilinear to equirectangular](rectilinear to equirectangular)
