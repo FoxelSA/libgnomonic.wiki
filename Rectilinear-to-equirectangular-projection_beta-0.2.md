@@ -21,3 +21,9 @@ Using the same gnomonic projection parameters as used in the direct algorithms d
 <p align="center">
 <img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/image/release-v0_2/generic-rectilinear.jpg?raw=true" height="256" width="256"> 
 </p>
+
+Using the invert of the generic algorithm with the exact same parameters, the following equirectangular tile is obtained : 
+
+<p align="center">
+<img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/image/release-v0_2/equirectangular-tile-invert.jpg?raw=true" height="256" width="256"> 
+</p>
