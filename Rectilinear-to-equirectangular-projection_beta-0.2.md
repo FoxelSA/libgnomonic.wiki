@@ -27,3 +27,5 @@ Using the invert of the generic algorithm with the exact same parameters, the fo
 <p align="center">
 <img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/image/release-v0_2/equirectangular-tile-invert.jpg?raw=true" height="256" width="256"> 
 </p>
+
+The obtained image is not the exact equirectangular tile we had in the begining. This is due to the parameters used for computing the rectilinear image that did not consider all the pixels of the equirectangular tile. 
