@@ -9,3 +9,9 @@ The second simplification is related to equirectangular mapping tile coming from
 The third simplification expects an entire equirectangular mapping to compute a rectilinear image that is defined by three angles and an horizontal apperture angle. The vertical apperture angle is deduced considering the desired rectilinear image width and height ratio. The focal length and pixel size of the rectilinear image are also deduced from rectilinear image size and apperture.
 
 ## Demonstration
+
+To illustrate the gnomonic projections provided by the library, the following entire equirectangular mapping [_(copyright (c) Didier Mouron under CC BY-SA license)_](http://dreamsofmouron.com/) captured using an [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) camera :
+
+<p align="center">
+<img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/image/release-v0_2/equirectangular.jpg?raw=true" height="256" width="512"> 
+</p>
