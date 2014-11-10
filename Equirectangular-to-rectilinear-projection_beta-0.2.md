@@ -12,7 +12,7 @@ The generic algorithm, and so all of its front-ends, can handle RGB and RGBA ima
 
 ## Demonstration
 
-To illustrate the results of the gnomonic projections provided by the library, the following entire equirectangular mapping [_(copyright (c) Didier Mouron under CC BY-SA license)_](http://dreamsofmouron.com/) captured using an [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) camera is considered :
+To illustrate the results of the gnomonic projection algorithms provided by the library, the following entire equirectangular mapping [_(copyright (c) Didier Mouron under CC BY-SA license)_](http://dreamsofmouron.com/) captured using an [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) camera is considered :
 
 <p align="center">
 <img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/image/release-v0_2/equirectangular.jpg?raw=true" height="256" width="512"> 
