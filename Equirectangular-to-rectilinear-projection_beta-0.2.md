@@ -18,7 +18,7 @@ To illustrate the results of the gnomonic projection algorithms provided by the 
 <img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/image/release-v0_2/equirectangular.jpg?raw=true" height="256" width="512"> 
 </p>
 
-A equirectangular tile is extracted from the entire mapping and is given by the following image : 
+An equirectangular tile is extracted from the entire mapping and is given by the following image : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/image/release-v0_2/equirectangular-tile.jpg?raw=true" height="256" width="256"> 
