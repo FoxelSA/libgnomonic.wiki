@@ -9,3 +9,5 @@ As case study, we consider here the equirectangular mapping rotation transform w
 <p align="center">
 <img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/image/release-v0_2/para-tim.png?raw=true" width="512"> 
 </p>
+
+One can see that using four threads, taking advantage of hyper-threading technology, the execution time is reduced by more than twice according to mono-threaded measure.
