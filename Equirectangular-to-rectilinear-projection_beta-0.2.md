@@ -30,8 +30,14 @@ Using the generic gnomonic projection algorithm with an _azimuth_ angle of _45_ 
 
 With the considered equirectangular tile and the provided projection parameters, each the pixel of the rectilinear image has an antecedent on the equirectangular tile. When this condition is not satisfied, the rectilinear pixels without equirectangular antecedents are left untouched.
 
-Considering now the entire equirectangular mapping and the apperture-specific gnomonic projection and taking _90_ degrees as _elevation_ angle, zero for both _azimuth_ and _roll_ angles and an apperture of _20_ over _3_ degrees, the following rectilinear image is obtained : 
+Considering now the entire equirectangular mapping and the apperture-specific gnomonic projection and taking _270_ degrees as _azimuth_ angle, zero for both _elevation_ and _roll_ angles and an apperture of _90_ degrees, the following rectilinear image is obtained : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/image/release-v0_2/apperture-rectilinear.jpg?raw=true" height="256" width="256"> 
+</p>
+
+Adding a specific _alpha_ mask to the equirectangular mapping and performing the same gnomonic projection taking the previous rectilinear image as seed, the following rectilinear correction can be made : 
+
+<p align="center">
+<img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/image/release-v0_2/apperture-rectilinear-mask.jpg?raw=true" height="256" width="256"> 
 </p>
