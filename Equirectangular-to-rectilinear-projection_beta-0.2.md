@@ -1,6 +1,6 @@
 ## Overview
 
-The library offers a generic algorithm for gnomonic projection allowing to compute rectilinear images from equirectangular mappings or single tiles extracted from an entire mapping. Formally, all the implemented gnomonic feature are simple front-ends to the previous generic algorithm.
+The library offers a generic algorithm for gnomonic projection allowing to compute rectilinear images from equirectangular mappings or single tiles extracted from an entire mapping. Formally, all the implemented gnomonic projection features are simple front-ends to the previous generic algorithm.
 
 The library offers three different ways of obtaining rectilinear images from equirectangular mappings, each offering a simplification of the parameters that are broadcasted to the generic algorithm. The first simplification is offered by the centered-specific projection that assume gnomonic projection center corresponds to the center of the computed rectilinear image.
 
