@@ -16,4 +16,8 @@ the following equirectangular tile, identical as the tile used in the documentat
 <img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/image/release-v0_2/equirectangular-tile.jpg?raw=true" height="256" width="256"> 
 </p>
 
-and 
+Using the same gnomonic projection parameters as used in the direct algorithms documentation, the following rectilinear image is computed : 
+
+<p align="center">
+<img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/image/release-v0_2/generic-rectilinear.jpg?raw=true" height="256" width="256"> 
+</p>
