@@ -33,7 +33,7 @@ The obtained image is not the exact equirectangular tile we had in the begining.
 The invert of apperture-specific algorithm can be used to perform correction of the mapping through rectilinear image that does not exhibit equirectangular deformation, specially near the mapped sphere poles. Considering the following rectilinear image : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/image/release-v0_2/equirectangular-tile-invert.jpg?raw=true" height="256" width="256"> 
+<img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/image/release-v0_2/corrected-rectilinear.jpg?raw=true" height="256" width="256"> 
 </p>
 
 it is simplier to perform correction using rectangular selection without mapping distortion. Using the invert apperture-specific algorithm and the same parameters as those used to extract the previous rectilinear image, 
