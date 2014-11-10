@@ -10,7 +10,7 @@ The third simplification expects an entire equirectangular mapping to compute a 
 
 ## Demonstration
 
-To illustrate the gnomonic projections provided by the library, the following entire equirectangular mapping [_(copyright (c) Didier Mouron under CC BY-SA license)_](http://dreamsofmouron.com/) captured using an [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) camera :
+To illustrate the results of the gnomonic projections provided by the library, the following entire equirectangular mapping [_(copyright (c) Didier Mouron under CC BY-SA license)_](http://dreamsofmouron.com/) captured using an [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) camera :
 
 <p align="center">
 <img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/image/release-v0_2/equirectangular.jpg?raw=true" height="256" width="512"> 
