@@ -6,10 +6,8 @@ This library is developed to perform gnomonic projections from a entire equirect
 
 The following pages give access to the presentation of the main features implemented in the library. Starting with the gnomonic and inverted gnomonic projection features, the following pages give a demonstration of their results : 
 
-* [Equirectangular to rectilinear](Equirectangular to rectilinear)
-* [Rectilinear to equirectangular](rectilinear to equirectangular)
-* [Equirectangular tile to rectilinear](Equirectangular tile to rectilinear_beta 0.2)
-* [Uncentered equirectangular tile to rectilinear](Uncentered equirectangular tile to rectilinear_beta 0.2)
+* [Equirectangular to rectilinear projection](Equirectangular to rectilinear projection_beta 0.2)
+* [Rectilinear to equirectangular projection](Rectilinear to equirectangular projection_beta 0.2)
 
 The library also allows to perform transformation on equiretangular mapping such as rotation. The following page gives a presentation of the rotation transform results : 
 
