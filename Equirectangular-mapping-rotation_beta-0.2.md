@@ -28,4 +28,4 @@ The following equirectangular mapping is obtained considering an _elevation_ ang
 <img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/image/release-v0_2/rot-xy-equirectangular.jpg?raw=true" height="256" width="512"> 
 </p>
 
-One has to keep in mind that such transformation on equirectangular mapping, even when considering high order interpolation schemes, affect the queality of the mapping. Large number of successive rotation will decrease the quality of the image.
+One has to keep in mind that such transformation on equirectangular mapping, even when considering high order interpolation schemes, affect the queality of the mapping. Large number of successive rotations will decrease the quality of the image.
