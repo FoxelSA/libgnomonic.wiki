@@ -11,7 +11,7 @@ The following pages give access to the presentation of the main features impleme
 * [Equirectangular tile to rectilinear](Equirectangular tile to rectilinear_beta 0.2)
 * [Uncentered equirectangular tile to rectilinear](Uncentered equirectangular tile to rectilinear_beta 0.2)
 
-The library also allows to perform transformation on equiretangular mapping such as rotation. The following page gives a presentation of the rotation transform : 
+The library also allows to perform transformation on equiretangular mapping such as rotation. The following page gives a presentation of the rotation transform results : 
 
 * [Equirectangular mapping rotation](Equirectangular mapping rotation_beta 0.2)
 
