@@ -2,7 +2,7 @@
 
 The library offers a generic algorithm for gnomonic projection allowing to compute rectilinear images from equirectangular mappings or single tiles extracted from an entire mapping. Formally, all the implemented gnomonic projection features are simple front-ends to the previous generic algorithm.
 
-The library offers three different ways of obtaining rectilinear images from equirectangular mappings, each offering a simplification of the parameters that are broadcasted to the generic algorithm. The first simplification is offered by the centered-specific projection that assume gnomonic projection center corresponds to the center of the computed rectilinear image.
+The library offers three different ways of obtaining rectilinear images from equirectangular mappings, each offering a specific simplification of the parameters necessary to the generic algorithm. The first simplification is offered by the centered-specific projection that assume gnomonic projection center corresponds to the center of the computed rectilinear image.
 
 The second simplification is related to equirectangular mapping tile coming from post-processed [Elphel](http://www3.elphel.com/index.php) camera sensor images. This front-end to the generic algorithms waits parameters that correspond to Elphel calibration standards and performs the conversion between Elphel-specific frame and the library frame.
 
