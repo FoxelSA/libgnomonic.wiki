@@ -41,3 +41,5 @@ Adding a specific _alpha_ mask to the equirectangular mapping and performing the
 <p align="center">
 <img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/image/release-v0_2/apperture-rectilinear-mask.jpg?raw=true" height="256" width="256"> 
 </p>
+
+The couch as now a much more epic color.
