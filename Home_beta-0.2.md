@@ -13,7 +13,7 @@ The library also allows to perform transformation on equirectangular mappings su
 
 * [Equirectangular mapping rotation](Equirectangular mapping rotation_beta 0.2)
 
-The implemented features follow the same representation of equirectangular mappings according to the frame in which is defined the manifold they map, typically a sphere. The following page explains how is defined this representation : 
+The implemented features follow the same definition of equirectangular mappings according to the frame in which is defined the manifold they map, typically a sphere. The following page gives the details of the definition : 
 
 * [Equirectangular mapping](Equirectangular mapping_beta 0.2)
 
