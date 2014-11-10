@@ -16,7 +16,7 @@ To illustrate the rotation of equirectangular mapping, we consider the following
 <img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/image/release-v0_2/demo_equirectangular.jpg?raw=true" height="256" width="512"> 
 </p>
 
-Considering and _azimuth_ angle of _90_ degrees and an _elevation_ angle of minus _90_ degrees, the following equirectangular mapping is obtained : 
+Considering and _azimuth_ angle of _90_ degrees and an _elevation_ angle of minus _90_ degrees, the following rotated equirectangular mapping is obtained : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/image/release-v0_2/rot-yz-equirectangular.jpg?raw=true" height="256" width="512"> 
