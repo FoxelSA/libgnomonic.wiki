@@ -4,3 +4,8 @@ The library offers three different gnomonic projection as simplified front-end t
 
 ## Demonstration
 
+Considering the following equirectangular mapping [_(copyright (c) Didier Mouron under CC BY-SA license)_](http://dreamsofmouron.com/) obtained using an [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) camera :
+
+<p align="center">
+<img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/image/release-v0_2/equirectangular.jpg?raw=true" height="256" width="512"> 
+</p>
