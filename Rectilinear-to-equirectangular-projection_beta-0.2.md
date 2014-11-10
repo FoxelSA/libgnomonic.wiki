@@ -9,3 +9,11 @@ Considering the following equirectangular mapping [_(copyright (c) Didier Mouron
 <p align="center">
 <img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/image/release-v0_2/equirectangular.jpg?raw=true" height="256" width="512"> 
 </p>
+
+the following equirectangular tile, identical as the tile used in the documentation of the direct algorithms, is extracted : 
+
+<p align="center">
+<img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/image/release-v0_2/equirectangular-tile.jpg?raw=true" height="256" width="256"> 
+</p>
+
+and 
