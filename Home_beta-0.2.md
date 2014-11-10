@@ -17,6 +17,10 @@ The implemented features follow the same definition of equirectangular mappings 
 
 * [Equirectangular mapping](Equirectangular mapping_beta 0.2)
 
+The library is currently entirely parallelized. The implemented algorithms simply expect a single extra integer to indicates the desired number of thread. The following page gives a case study : 
+
+* [Parallel processing](Parallel processing_beta 0.2)
+
 In order to fit the library and its sub-modules requirements, bitmap memory format has to be respected as explained in the following page : 
 
 * [Image memory format](Image memory format_beta 0.2)
