@@ -12,7 +12,7 @@ Considering the mapped sphere by an equirectangular mapping, the following image
 <i>Mapped sphere frame with x (red), y (green) and z (blue) axis</i>
 </p>
 
-The equirectangular mapping of the sphere is provided through a bitmap structure that should have twice the amount of pixels in the horizontal direction (width) rather than in the elevation direction (height). Considering the mapping frame, the extremity of the three dimensional frame __x__ vector is located at mid height and contained in the first pixels column (left). The __y__ vector extremity is also located at mid height but contained in the pixels column at the third quarter (left) of the mapping horizon. The __z__ vector is obtained through cross product to retrieve a direct frame.
+The equirectangular mapping of the sphere is provided through a bitmap structure that should have twice the amount of pixels in the horizontal direction (width) rather than in the elevation direction (height). Considering the mapping frame, the extremity of the three dimensional frame __x__ vector is located at mid height and contained in the first pixels column (left). The __y__ vector extremity is also located at mid height but contained in the pixels column at the third quarter (left) of the mapping horizon. The __z__ vector extremity, formally, is the top pixels line of the mapping.
 
 ## Rectilinear mapping
 
