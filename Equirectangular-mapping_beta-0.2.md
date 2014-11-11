@@ -8,6 +8,7 @@ Considering the mapped sphere by an equirectangular mapping, the following image
 
 <p align="center">
 <img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/image/release-v0_2/frame.png?raw=true"width="512">
+<i>Mapped sphere frame with x (red), y (green) and z (blue) axis</i>
 </p>
 
 The equirectangular mapping of the sphere is provided through a bitmap structure that should have twice the amount of pixels in the horizontal direction than in the elevation direction, fitting the mapping of the sphere. The extremity of the three dimensional frame __x__ vector is located at mid height of the mapping and contained in the first pixels column. The __y__ vector extremity is also located at mid height but contained in the pixels column at the third quarter of the mapping horizon. The __z__ vector is obtained through cross product to retrieve a direct frame.
