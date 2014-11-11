@@ -10,15 +10,15 @@
 
 * [Equirectangular mapping rotation](Equirectangular mapping rotation)
 
-&nbsp; Presentation : mappings
+&nbsp; Presentation : definitions
 
 * [Equirectangular mapping](Equirectangular mapping)
 
-&nbsp; Presentation : parallel processing
+&nbsp; Presentation : parallelization
 
 * [Parallel processing](Parallel processing)
 
-&nbsp; Presentation : image format
+&nbsp; Presentation : standards
 
 * [Image memory format](Image memory format)
 
