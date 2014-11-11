@@ -4,7 +4,7 @@ All the implemented algorithms of the library have a parallelized implementation
 
 ## Case study
 
-As case study, we consider here the equirectangular mapping rotation transform with a _6000_ by _3000_ pixels _RGB_ image. The computer is a small form factor Intel(R) Core(TM) i7-4500U CPU @ 1.80GHz, with two physical cores and four threads, and _16_ GB of memory. The following figure shows the execution time according to the number of thread : 
+As case study, we consider here a _18_ megapixel equirectangular mapping on which a rotation is applied. The case study is performed on a small form factor computer with _Intel i7-4500U_ at _1.80GHz_ with two physical cores and four threads. The considered computer offers _16GB_ of memory. The following figure shows the results of execution times according to the number of asked threads : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/image/release-v0_2/para-tim.png?raw=true" width="512"> 
