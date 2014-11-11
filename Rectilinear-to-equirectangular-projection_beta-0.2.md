@@ -32,7 +32,7 @@ Using the invert of the generic algorithm with the exact same parameters, the fo
 
 The obtained image is not the exact equirectangular tile we had in the begining. This is due to the parameters used for computing the rectilinear image that did not consider all the pixels of the equirectangular tile. As a consequence, the invert algorithms are strict inverts of direct algorithms if and only if the rectilinear images are computed with parameters that ensure all equirectangular pixels consideration.
 
-The invert of apperture-specific algorithm can be used to perform correction of the mapping through rectilinear image that does not exhibit equirectangular deformation, specially near the mapped sphere poles. Considering the following rectilinear image : 
+The invert of apperture-specific algorithm can be used to perform correction of the mapping through rectilinear image that does not exhibit equirectangular deformations, specially near the mapped sphere poles. Considering the following rectilinear image : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/image/release-v0_2/corrected-rectilinear.jpg?raw=true" height="256" width="256"> 
