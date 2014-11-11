@@ -8,7 +8,7 @@ The second simplification is related to equirectangular mapping tiles coming fro
 
 The third simplification expects an entire equirectangular mapping to compute a rectilinear image that is defined by three direction angles and an horizontal apperture angle. The vertical apperture angle is deduced considering the desired rectilinear image width and height ratio. The focal length and pixel size of the rectilinear image are also deduced from rectilinear image size and projection apperture angles.
 
-The generic algorithm, and so all of its front-ends, can handle RGB and RGBA images. If the input image has no alphal channel, a RGB to RGB drawing is performed. If the input image has an alpha channel, it is used as input transparency (zero being perfect transparency). Moreover, the alpha channel of the input image is drawn in the alpha channel of the rectilinear output image when available.
+The generic algorithm, and so all of its front-ends, can handle _rgb_ and _rgba_ images. If the input image has no alphal channel, a _rgb_ to _rgb_ drawing is performed. If the input image has an alpha channel, it is used as input transparency (zero being perfect transparency). Moreover, the alpha channel of the input image is drawn in the alpha channel of the rectilinear output image when available.
 
 ## Demonstration
 
