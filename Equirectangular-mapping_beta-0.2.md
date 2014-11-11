@@ -8,7 +8,7 @@ Considering the mapped sphere by an equirectangular mapping, the following image
 
 <p align="center">
 <img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/image/release-v0_2/frame.png?raw=true"width="512">
-
+<br>
 <i>Mapped sphere frame with x (red), y (green) and z (blue) axis</i>
 </p>
 
