@@ -44,4 +44,4 @@ it is simplier to perform correction using rectangular selection. Using an appro
 <img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/image/release-v0_2/equirectangular-corrected.jpg?raw=true" height="256" width="512"> 
 </p>
 
-In order to use safely the invert gnomonic projection algorithm, one has to keep in mind that mapping of curves such as sphere are tricky in numerical terms. In our case of equirectangular mapping, both first and last bitmap lines correspond, almost, to the same point of the sphere. Performing successive projection and their invert can lead to differencies without implying, formally, loss of information.
+In order to safely use the inverts of gnomonic projection algorithms, one has to keep in mind that mapping of curves such as sphere are tricky in numerical terms. In our case of equirectangular mapping, both first and last bitmap lines correspond, almost, to the same point of the sphere. Performing successive projection and their invert can lead to differencies without implying, formally, loss of information.
