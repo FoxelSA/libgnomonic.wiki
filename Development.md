@@ -15,6 +15,7 @@ This page gives access to development history. It gives the added features docum
 **Beta 0.1 - Release 0.1 (v0.1)**
 
 * [Home page of release 0.1 (v0.1)](Home)
+* [Home page of release 0.1 (v0.1)](Home_v0.1)
 * [Equirectangular to rectilinear](Equirectangular to rectilinear)
 * [Rectilinear to equirectangular](rectilinear to equirectangular)
 * [Equirectangular tile to rectilinear](Equirectangular tile to rectilinear)
