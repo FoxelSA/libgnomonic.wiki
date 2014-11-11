@@ -38,7 +38,7 @@ The invert of apperture-specific algorithm can be used to perform correction of 
 <img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/image/release-v0_2/corrected-rectilinear.jpg?raw=true" height="256" width="256"> 
 </p>
 
-it is simplier to perform correction using rectangular selection. Using the invert apperture-specific algorithm with the same parameters as those used to extract the previous rectilinear image and the appropriate alpha mask, the following corrected mapping can be computed : 
+it is simplier to perform correction using rectangular selection. Using an appropriate alpha mask and the invert of apperture-specific algorithm with the same parameters as those used to extract the previous rectilinear image, the following corrected mapping can be computed : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/image/release-v0_2/equirectangular-corrected.jpg?raw=true" height="256" width="512"> 
