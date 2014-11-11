@@ -8,17 +8,13 @@ The following pages give access to the presentation of the main algorithms imple
 
 Presentation : projections
 
-* [Equirectangular to rectilinear](Equirectangular to rectilinear)
-* [Rectilinear to equirectangular](rectilinear to equirectangular)
-* [Equirectangular tile to rectilinear](Equirectangular tile to rectilinear)
+* [Equirectangular to rectilinear](Equirectangular to rectilinear_v0.1)
+* [Rectilinear to equirectangular](rectilinear to equirectangular_v0.1)
+* [Equirectangular tile to rectilinear](Equirectangular tile to rectilinear_v0.1)
 
 Presentation : transformations
 
-* [Equirectangular rotation](Equirectangular rotation)
-
-## Development
-
-The _libgnomonic_ current release is 0.1 (v0.1). The master branch contains the current beta version. Read the [development logs](Development) for more information and documentation about the current state of the master branch.
+* [Equirectangular rotation](Equirectangular rotation_v0.1)
 
 ## Dependencies
 
