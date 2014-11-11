@@ -1,6 +1,6 @@
 ## Overview
 
-The images memory format considered by the library is historical binary bitmaps. This page gives the expected standards for images storage and manipulation according to bitmap format.
+The images memory format considered by the library is historical binary bitmaps. This page gives the library expected standards for images storage and manipulation according to bitmap format.
 
 ## Image memory format
 
