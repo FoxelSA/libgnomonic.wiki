@@ -2,6 +2,8 @@
 
 The library offers three different gnomonic projection algorithms as simplified front-ends to the generic algorithm. It also offers an invert to all implemented algorithms. It means that four invert gnomonic projection algorithms are available that invert the generic algorithm and its three front-ends. The invert algorithms are implemented with the exact same prototype, considering the same parameters in the same order, except that the two images are swap in their input and output role.
 
+The management of _rgb_ and _rgba_ images works the same as the direct algorithms, as explained in their documentation page.
+
 ## Demonstration
 
 Considering the following equirectangular mapping [_(copyright (c) Didier Mouron under CC BY-SA license)_](http://dreamsofmouron.com/) obtained using an [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) camera :
