@@ -24,7 +24,7 @@ An equirectangular tile is extracted from the entire mapping and is given by the
 <img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/image/release-v0_2/equirectangular-tile.jpg?raw=true" height="256" width="256"> 
 </p>
 
-Using the generic gnomonic projection algorithm with an _azimuth_ angle of _45_ degrees and _elevation_ and _roll_ angles to zero, a focal length of _7_ millimeters, a pixel size of _0.05_ millimeters and a shift of the gnomonic projection center of _10_ pixels in both direction according to rectilinear image center, the following rectilinear image is obtained : 
+Using the generic gnomonic projection algorithm with an _azimuth_ angle of _45_ degrees and _elevation_ and _roll_ angles to zero, a focal length of _7_ _mm_, a pixel size of _0.05_ _mm_ and a shift of the gnomonic projection center of _10_ pixels in both direction according to rectilinear image center, the following rectilinear image is obtained : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/image/release-v0_2/generic-rectilinear.jpg?raw=true" height="256" width="256"> 
