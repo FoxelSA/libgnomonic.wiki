@@ -6,7 +6,7 @@ This rotation is preformed considering the library standard three angles defined
 
     M(azimuth,elevation,roll) = Ry(elevation) Rz(azimuth) Rx(roll)
 
-The initial mapping is rotated using the computed matrix as the frame sphere experience no transform. The rotated mapping is then projected on the invariant sphere to extract the rotated equirectangular mapping.
+The initial mapping is rotated using the computed matrix as the mapped sphere experience no transform. The rotated mapping is then projected on the invariant sphere to extract the rotated equirectangular mapping.
 
 ## Demonstration
 
