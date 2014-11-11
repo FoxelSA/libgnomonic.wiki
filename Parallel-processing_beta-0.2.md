@@ -1,6 +1,6 @@
 ## Overview
 
-All the implemented algorithms of the library have a parallelized implementation using [OpenMP](http://openmp.org/wp/). In facts, the standard algorithms implementation are mono-threaded front-end to the parallelized algorithm in which the actual code is written. The parallelized algorithms have simply an extra integer parameter that specify the desired number of threads to use.
+All the implemented algorithms of the library have a parallelized implementation using [OpenMP](http://openmp.org/wp/). In facts, the standard algorithms implementation are mono-threaded front-ends to the parallelized algorithm in which the actual code is written. The parallelized algorithms have simply an extra integer parameter that specify the desired number of threads to use.
 
 ## Case study
 
