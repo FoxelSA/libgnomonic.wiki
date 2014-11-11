@@ -38,7 +38,7 @@ Considering now the entire equirectangular mapping and the apperture-specific gn
 <img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/image/release-v0_2/apperture-rectilinear.jpg?raw=true" height="256" width="256"> 
 </p>
 
-Adding a specific _alpha_ mask to the equirectangular mapping and performing the same gnomonic projection taking the previous rectilinear image as seed, the following rectilinear correction can be made : 
+Adding a specific _alpha_ mask to the equirectangular mapping and performing the same gnomonic projection taking the previous rectilinear image as initialization, the following rectilinear image correction can be made using algorithm alpha channel management : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/image/release-v0_2/apperture-rectilinear-mask.jpg?raw=true" height="256" width="256"> 
