@@ -18,7 +18,7 @@ The equirectangular mapping of the sphere is provided through a bitmap structure
 
 The rectilinear plane on which rectilinear mappings are built is always located as illustrated on the previous image, in yellow. The focal length defines the distance to the origin of the mapped sphere and the intersection between __x__ direction and the rectilinear plane always defines the center of the gnomonic projection.
 
-The size of the recilinear image is set using its size in pixels and the pixels size, assumed to be the same on both directions. Pixel size and focal length are usually asked in milimeters by the implemented algorithms.
+The size of the recilinear image is set using its size in pixels and the pixels size, assumed to be the same on both directions. Pixel size and focal length are waited in millimeters by the implemented algorithms.
 
 In order to select the desired part of the equirectangular mapping that is projected on the rectilinear plane, three rotation matrices are considered defined by the _azimuth_, the _elevation_ and the _roll_ angles. Considering a pixel in the rectilinear plane _(x,y,z)_, part of the desired rectilinear image, the corresponding point of the equirectangular mapping is obtained using the transformation : 
 
