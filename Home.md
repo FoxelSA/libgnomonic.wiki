@@ -1,4 +1,4 @@
-## Overview - libgnomonic 0.2 (v0.2)
+## Overview - libgnomonic 0.2
 
 This library is developed to perform gnomonic projections from a entire equirectangular mapping of spherical panoramas to extract rectilinear mappings. It also ensure gnomonic projections of specific tiles of equirectangular mappings to obtain rectilinear mappings from single tiles. Each provided projection algorithm comes with an implementation of its inverse operation.
 
@@ -33,9 +33,9 @@ The _libgnomonic_ current release is 0.2 (v0.2). The master branch contains the 
 
 The _libgnomonic_ comes with the following provided sub-modules : 
 
-* __libinter 0.2 (v0.2)__ <[libinter repository](https://github.com/FoxelSA/libinter/tree/v0.1)>
+* __libinter 0.2__ <[libinter repository](https://github.com/FoxelSA/libinter/tree/v0.1)>
 
-Documentation is build using doxygen.
+Documentation is built using doxygen.
 
 ## Compilation
 
