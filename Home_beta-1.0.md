@@ -47,7 +47,7 @@ To clone the repository, use the command :
 
 To build sub-modules and binaries with make, use the command : 
 
-    $ make [OPENMP=false]
+    $ make clean-all && make [OPENMP=false]
 
 To rebuild the binaries without rebuilding sub-modules : 
 
