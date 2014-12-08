@@ -45,17 +45,23 @@ To clone the repository, use the command :
     $ cd libgnomonic
     $ git checkout v1.0
 
-To build the binaries using make, use the command : 
+To build sub-modules and binaries with make, use the command : 
 
-    $ make clean && make [OPENMP=false]
+    $ make [OPENMP=false]
 
-To install or uninstall the binaries on the local computer, use the command : 
+To rebuild the binaries without rebuilding sub-modules : 
 
-    # make install
-    # make uninstall
+    $ make clean && make build [OPENMP=false]
+
+To rebuild sub-modules only, use the command : 
+
+    $ make clean-modules && make modules [OPENMP=false]
 
 To generate the documentation, use the command : 
 
-    $ make documentation
+    $ make clean-documentation && make documentation
 
-When documentation is generated, the previous one is preliminary removed.
+To install or uninstall the binaries on the local computer, use the commands : 
+
+    # make install
+    # make uninstall
