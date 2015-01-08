@@ -27,7 +27,7 @@ In order to fit the library and its sub-modules requirements, bitmap memory form
 
 ## Development
 
-The _libgnomonic_ current release is 0.2 (v0.2). The master branch contains the current beta version. Read the [development logs](Development) for more information and documentation about the current state of the master branch.
+The _libgnomonic_ current release is 0.2.1 (v0.2.1). The master branch contains the current beta version. Read the [development logs](Development) for more information and documentation about the current state of the master branch.
 
 ## Dependencies
 
