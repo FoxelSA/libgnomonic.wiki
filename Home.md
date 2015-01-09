@@ -31,7 +31,11 @@ The _libgnomonic_ current release is 0.2.1 (v0.2.1). The master branch contains 
 
 ## Dependencies
 
-The _libgnomonic_ comes with the following provided sub-modules : 
+The _libgnomonic_ comes with the following package (Ubuntu 14.04 LTS) dependencies : 
+
+* __build-essential__
+
+and the following provided sub-modules : 
 
 * __libinter 0.2__ <[libinter repository](https://github.com/FoxelSA/libinter/tree/v0.2)>
 
