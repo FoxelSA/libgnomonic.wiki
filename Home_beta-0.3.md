@@ -9,7 +9,7 @@ The following pages give access to the presentation of the main features impleme
 * [Equirectangular to rectilinear projection](Equirectangular to rectilinear projection_beta 0.3)
 * [Rectilinear to equirectangular projection](Rectilinear to equirectangular projection_beta 0.3)
 
-The library also allows to perform transformation on equirectangular mappings such as rotation. The following page gives a presentation of the rotation transform results : 
+The library also allows to perform transformation on equirectangular mappings such as rotation. The following page gives a presentation of the transformation results : 
 
 * [Equirectangular mapping rotation](Equirectangular mapping rotation_beta 0.3)
 
