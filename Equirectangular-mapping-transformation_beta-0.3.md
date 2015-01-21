@@ -1,8 +1,8 @@
 ## Overview
 
-According to the library defined frame, the rotation transform allows to performs rotation of equirectangular mappings. This feature is typically used in case mapping are not aligned, in term of orentation, to a reference body such as earth local frame. An example is to align the mapping horizon to the mapping pixel defined horizontal.
+Assuming equirectangular mappings are related to sphere, its point are element of the sphere it maps. Linear transformations can then be applied on the three-dimensionnal points. The library allows to apply such transformation giving a three by three matrix. It also offers a front-end function that builds rotation matrix that is then applied to the provided mapping. Rotations are typically used in case mapping are not aligned, in term of orentation, to a reference body such as earth local frame.
 
-This rotation is preformed considering the library standard three angles defined matrix. Considering the _azimuth_, the _elevation_ and the _roll_ angle associtated with the library standard frame, the rotation matrix is obtained as follow : 
+Considering rotation transformation and its specific front-end algorithm, the library standard three angles defined matrix is used. Considering the _azimuth_, the _elevation_ and the _roll_ angle associtated with the library standard frame, the rotation matrix is then obtained as follow : 
 
     M(azimuth,elevation,roll) = Ry(elevation) Rz(azimuth) Rx(roll)
 
