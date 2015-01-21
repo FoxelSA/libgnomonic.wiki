@@ -1,6 +1,6 @@
 ## Overview
 
-Assuming equirectangular mappings are related to sphere, their points are elements of the sphere it maps. Linear transformations can then be applied on the three-dimensionnal points. The library allows to apply such transformation giving a three by three matrix. It also offers a front-end function that builds rotation matrix that is then applied to the provided mapping. Rotations are typically used in case mapping are not aligned, in term of orentation, to a reference body such as earth local frame.
+Assuming equirectangular mappings are related to sphere, their points are elements of the sphere it maps. Linear transformations can then be applied on those three-dimensionnal points. The library allows to apply such transformation giving a three by three matrix. It also offers a front-end function that builds rotation matrix that is then applied to the provided mapping. Rotations are typically used in case mapping are not aligned, in term of orentation, to a reference body such as earth local frame.
 
 Considering rotation transformation and its specific front-end algorithm, the library standard three angles defined matrix is used. Considering the _azimuth_, the _elevation_ and the _roll_ angle associtated with the library standard frame, the rotation matrix is then obtained as follow : 
 
