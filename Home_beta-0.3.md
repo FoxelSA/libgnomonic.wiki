@@ -6,24 +6,24 @@ This library is developed to perform gnomonic projections from a entire equirect
 
 The following pages give access to the presentation of the main features implemented in the library. Starting with the gnomonic and inverted gnomonic projection features, the following pages give a demonstration of their results : 
 
-* [Equirectangular to rectilinear projection](Equirectangular to rectilinear projection)
-* [Rectilinear to equirectangular projection](Rectilinear to equirectangular projection)
+* [Equirectangular to rectilinear projection](Equirectangular to rectilinear projection_beta 0.3)
+* [Rectilinear to equirectangular projection](Rectilinear to equirectangular projection_beta 0.3)
 
 The library also allows to perform transformation on equirectangular mappings such as rotation. The following page gives a presentation of the rotation transform results : 
 
-* [Equirectangular mapping rotation](Equirectangular mapping rotation)
+* [Equirectangular mapping rotation](Equirectangular mapping rotation_beta 0.3)
 
 The features implemented in the library follow the same definition of equirectangular mappings according to the frame in which is defined the manifold they map, typically a sphere. The following page gives the details of the definition : 
 
-* [Equirectangular mapping](Equirectangular mapping)
+* [Equirectangular mapping](Equirectangular mapping_beta 0.3)
 
 The library is currently entirely parallelized. The implemented algorithms simply expect a single extra integer to indicates the desired number of thread. The following page gives a case study : 
 
-* [Parallel processing](Parallel processing)
+* [Parallel processing](Parallel processing_beta 0.3)
 
 In order to fit the library and its sub-modules requirements, bitmap memory format has to be respected as explained in the following page : 
 
-* [Image memory format](Image memory format)
+* [Image memory format](Image memory format_beta 0.3)
 
 ## Development
 
