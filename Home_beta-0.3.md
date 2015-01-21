@@ -15,7 +15,7 @@ The library also allows to perform transformation on equirectangular mappings su
 
 The features implemented in the library follow the same definition of equirectangular mappings according to the frame in which is defined the manifold they map, typically a sphere. The following page gives the details of this definition : 
 
-* [Equirectangular mapping](Equirectangular mapping_beta 0.3)
+* [Equirectangular mapping frame](Equirectangular mapping frame_beta 0.3)
 
 The library is currently entirely parallelized. The implemented algorithms simply expect a single extra integer to indicates the desired number of thread. The following page gives a case study : 
 
