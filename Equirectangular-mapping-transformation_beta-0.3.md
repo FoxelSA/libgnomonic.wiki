@@ -12,13 +12,13 @@ To illustrate the results of linear transformations, we consider rotation transf
 <img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/image/release-v0_3/equirectangular.jpg?raw=true" height="256" width="512"> 
 </p>
 
-Considering and _azimuth_ angle of _90_ degrees and an _elevation_ angle of minus _90_ degrees, the following rotated equirectangular mapping is obtained : 
+Considering and _azimuth (z)_ angle of _90_ degrees and an _elevation (y)_ angle of minus _90_ degrees, the following rotated equirectangular mapping is obtained : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/image/release-v0_3/rot-yz-equirectangular.jpg?raw=true" height="256" width="512"> 
 </p>
 
-The following equirectangular mapping is obtained considering an _elevation_ angle of minus _90_ degrees and a _roll_ angle of _180_ degrees : 
+The following equirectangular mapping is obtained considering an _elevation_ angle of minus _90_ degrees and a _roll (x)_ angle of _180_ degrees : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/image/release-v0_3/rot-xy-equirectangular.jpg?raw=true" height="256" width="512"> 
