@@ -33,7 +33,7 @@ The _libgnomonic_ current release is 0.3 (v0.3). The master branch contains the 
 
 The _libgnomonic_ comes with the following provided sub-modules : 
 
-* __libinter 0.3__ <[libinter repository](https://github.com/FoxelSA/libinter)>
+* __libinter 0.3__ <[libinter repository](https://github.com/FoxelSA/libinter/tree/v0.3)>
 
 Documentation is built using doxygen.
 
