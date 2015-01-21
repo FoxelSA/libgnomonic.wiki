@@ -14,7 +14,7 @@ This page gives access to development history. It gives the added features docum
 
 **Beta 0.2 - Release 0.2 (v0.2)**
 
-* [Home page of release 0.2 (v0.2)](Home)
+* [Home page of release 0.2 (v0.2)](Home_v0.2)
 * [Equirectangular to rectilinear projection](Equirectangular to rectilinear projection)
 * [Rectilinear to equirectangular projection](Rectilinear to equirectangular projection)
 * [Equirectangular mapping rotation](Equirectangular mapping rotation)
