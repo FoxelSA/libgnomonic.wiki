@@ -4,12 +4,6 @@ Assuming equirectangular mappings are related to sphere, their points are elemen
 
 The points that correspond to the input equirectangular mapping are placed in the three-dimensional frame before to apply the linear transform. Initially, the points are element of a sphere that is invarient during the linear transformation. If the image points set of the transformation is a sub-set of the sphere, the output mapping is computed by spherical deprojection. Otherwise, each point is interpreted as element of a sphere defined by its distance to origin to perform the spherical deprojection.
 
-Considering the rotation transformation specific front-end algorithm, the following matrix : 
-
-    M(azimuth,elevation,roll) = Ry(elevation) Rz(azimuth) Rx(roll)
-
-is built using the three provided angles according to library standard frame.
-
 ## Demonstration
 
 To illustrate the results of linear transformations, we consider rotation transformations and the following mapping [_(copyright (c) Didier Mouron under CC BY-SA license)_](http://dreamsofmouron.com/) obtained using an [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) camera : 
