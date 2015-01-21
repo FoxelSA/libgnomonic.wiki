@@ -2,11 +2,13 @@
 
 Assuming equirectangular mappings are related to sphere, their points are elements of the sphere it maps. Linear transformations can then be applied on those three-dimensionnal points. The library allows to apply such transformation giving a three by three matrix. It also offers a front-end function that builds rotation matrix that is then applied to the provided mapping. Rotations are typically used in case mapping are not aligned, in term of orentation, to a reference body such as earth local frame.
 
-Considering rotation transformation and its specific front-end algorithm, the library standard three angles defined matrix is used. Considering the _azimuth_, the _elevation_ and the _roll_ angle associtated with the library standard frame, the rotation matrix is then obtained as follow : 
+The points that correspond to the input equirectangular mapping are placed in the three-dimensional frame before to apply the linear transform. Initially, the points are element of a sphere that is invarient during the linear transformation. If the image set of the transformation is a sub-set of the sphere, the output mapping is computed by spherical deprojection.
+
+Considering the rotation transformation specific front-end algorithm, the following matrix : 
 
     M(azimuth,elevation,roll) = Ry(elevation) Rz(azimuth) Rx(roll)
 
-The initial mapping is rotated using the computed matrix as the mapped sphere experience no transform. The rotated mapping is then projected on the invariant sphere to extract the rotated equirectangular mapping.
+is built using the three provided angles according to library standard frame.
 
 ## Demonstration
 
