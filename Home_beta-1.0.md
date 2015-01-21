@@ -1,4 +1,4 @@
-## Overview - libgnomonic 1.0
+## Overview - libgnomonic 0.3
 
 This library is developed to perform gnomonic projections from a entire equirectangular mapping of spherical panoramas to extract rectilinear mappings. It also ensure gnomonic projections of specific tiles of equirectangular mappings to obtain rectilinear mappings from single tiles. Each provided projection algorithm comes with an implementation of its inverse operation.
 
@@ -27,13 +27,13 @@ In order to fit the library and its sub-modules requirements, bitmap memory form
 
 ## Development
 
-The _libgnomonic_ current release is 1.0 (v1.0). The master branch contains the current beta version. Read the [development logs](Development) for more information and documentation about the current state of the master branch.
+The _libgnomonic_ current release is 0.3 (v0.3). The master branch contains the current beta version. Read the [development logs](Development) for more information and documentation about the current state of the master branch.
 
 ## Dependencies
 
 The _libgnomonic_ comes with the following provided sub-modules : 
 
-* __libinter beta 0.3__ <[libinter repository](https://github.com/FoxelSA/libinter)>
+* __libinter 0.3__ <[libinter repository](https://github.com/FoxelSA/libinter)>
 
 Documentation is built using doxygen.
 
@@ -43,7 +43,7 @@ To clone the repository, use the command :
 
     $ git clone https://github.com/FoxelSA/libgnomonic.git --recursive
     $ cd libgnomonic
-    $ git checkout v1.0
+    $ git checkout v0.3
 
 To build sub-modules and binaries with make, use the command : 
 
