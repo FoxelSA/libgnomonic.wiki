@@ -21,7 +21,7 @@ The library is currently entirely parallelized. The implemented algorithms simpl
 
 * [Parallel processing](Parallel processing_beta 0.3)
 
-In order to fit the library and its sub-modules requirements, bitmap memory format has to be respected as explained in the following page : 
+In order to fit the library and its sub-modules requirements, bitmap memory format has to be considered as explained in the following page : 
 
 * [Image memory format](Image memory format_beta 0.3)
 
