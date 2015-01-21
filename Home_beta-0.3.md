@@ -17,7 +17,7 @@ The features implemented in the library follow the same definition of equirectan
 
 * [Equirectangular mapping frame](Equirectangular mapping frame_beta 0.3)
 
-The library is currently entirely parallelized. The implemented algorithms simply expect a single extra integer to indicates the desired number of thread. The following page gives a case study : 
+The library is currently entirely parallelized. The implemented algorithms simply expect a single extra integer to indicates the desired number of thread. The following page gives a case study of parallelization results : 
 
 * [Parallel processing](Parallel processing_beta 0.3)
 
