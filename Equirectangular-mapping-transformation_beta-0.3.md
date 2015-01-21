@@ -2,7 +2,7 @@
 
 Assuming equirectangular mappings are related to sphere, their points are elements of the sphere it maps. Linear transformations can then be applied on those three-dimensionnal points. The library allows to apply such transformation giving a three by three matrix. It also offers a front-end algorithms that builds rotation matrix with three angles. Rotations are typically used in case mapping are not aligned, in term of orentation, to a reference body such as earth local frame.
 
-The points that correspond to the input equirectangular mapping are placed in the three-dimensional frame before to apply the linear transform. Initially, the points are element of a sphere that is invarient during the linear transformation. If the image set of the transformation is a sub-set of the sphere, the output mapping is computed by spherical deprojection.
+The points that correspond to the input equirectangular mapping are placed in the three-dimensional frame before to apply the linear transform. Initially, the points are element of a sphere that is invarient during the linear transformation. If the image points set of the transformation is a sub-set of the sphere, the output mapping is computed by spherical deprojection. Otherwise, each point is interpreted as element of a sphere defined by its distance to origin to perform the spherical deprojection.
 
 Considering the rotation transformation specific front-end algorithm, the following matrix : 
 
