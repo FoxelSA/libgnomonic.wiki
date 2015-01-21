@@ -8,7 +8,7 @@ This page gives access to development history. It gives the added features docum
 * [Equirectangular to rectilinear projection](Equirectangular to rectilinear projection_beta 0.3)
 * [Rectilinear to equirectangular projection](Rectilinear to equirectangular projection_beta 0.3)
 * [Equirectangular mapping transformation](Equirectangular mapping transformation_beta 0.3)
-* [Equirectangular mapping](Equirectangular mapping_beta 0.3)
+* [Equirectangular mapping frame](Equirectangular mapping frame_beta 0.3)
 * [Parallel processing](Parallel processing_beta 0.3)
 * [Image memory format](Image memory format_beta 0.3)
 
