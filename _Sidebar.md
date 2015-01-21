@@ -8,11 +8,11 @@
 
 &nbsp; Section : transformations
 
-* [Equirectangular mapping rotation](Equirectangular mapping rotation)
+* [Equirectangular mapping transformation](Equirectangular mapping transformation)
 
 &nbsp; Section : definitions
 
-* [Equirectangular mapping](Equirectangular mapping)
+* [Equirectangular mapping frame](Equirectangular mapping frame)
 
 &nbsp; Section : parallelization
 
