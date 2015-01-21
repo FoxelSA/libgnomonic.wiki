@@ -11,7 +11,7 @@ The following pages give access to the presentation of the main features impleme
 
 The library also allows to perform transformation on equirectangular mappings such as rotation. The following page gives a presentation of the transformation results : 
 
-* [Equirectangular mapping rotation](Equirectangular mapping rotation_beta 0.3)
+* [Equirectangular mapping transformation](Equirectangular mapping transformation_beta 0.3)
 
 The features implemented in the library follow the same definition of equirectangular mappings according to the frame in which is defined the manifold they map, typically a sphere. The following page gives the details of the definition : 
 
