@@ -15,19 +15,19 @@ The generic algorithm, and so all of its front-ends, can handle _rgb_ and _rgba_
 To illustrate the results of the gnomonic projection algorithms provided by the library, the following entire equirectangular mapping [_(copyright (c) Didier Mouron under CC BY-SA license)_](http://dreamsofmouron.com/) captured using an [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) camera is considered :
 
 <p align="center">
-<img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/image/release-v0_3/equirectangular.jpg?raw=true" height="256" width="512"> 
+<img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/image/release-v0_4/equirectangular.jpg?raw=true" height="256" width="512"> 
 </p>
 
 An equirectangular tile is extracted from the entire mapping and is given by the following image : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/image/release-v0_3/equirectangular-tile.jpg?raw=true" height="256" width="256"> 
+<img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/image/release-v0_4/equirectangular-tile.jpg?raw=true" height="256" width="256"> 
 </p>
 
 Using the generic gnomonic projection algorithm with an _azimuth_ angle of _45_ degrees and _elevation_ and _roll_ angles set to zero, a focal length of _7_ _mm_, a pixel size of _0.05_ _mm_ and a shift of the gnomonic projection center of _10_ pixels in both direction according to rectilinear image center, the following rectilinear image is obtained : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/image/release-v0_3/generic-rectilinear.jpg?raw=true" height="256" width="256"> 
+<img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/image/release-v0_4/generic-rectilinear.jpg?raw=true" height="256" width="256"> 
 </p>
 
 With the considered equirectangular tile and the provided projection parameters, each pixel of the rectilinear image has an antecedent on the equirectangular tile. When this condition is not satisfied, the rectilinear pixels without equirectangular antecedents are left untouched.
@@ -35,13 +35,13 @@ With the considered equirectangular tile and the provided projection parameters,
 Considering now the entire equirectangular mapping and the apperture-specific gnomonic projection algorithm and taking _270_ degrees as _azimuth_ angle, zero for both _elevation_ and _roll_ angles and an apperture of _90_ degrees, the following rectilinear image is obtained : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/image/release-v0_3/apperture-rectilinear.jpg?raw=true" height="256" width="256"> 
+<img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/image/release-v0_4/apperture-rectilinear.jpg?raw=true" height="256" width="256"> 
 </p>
 
 Adding a specific _alpha_ mask to the equirectangular mapping and performing the same gnomonic projection taking the previous rectilinear image as initialization, the following rectilinear image correction can be made using algorithm alpha channel management : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/image/release-v0_3/apperture-rectilinear-mask.jpg?raw=true" height="256" width="256"> 
+<img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/image/release-v0_4/apperture-rectilinear-mask.jpg?raw=true" height="256" width="256"> 
 </p>
 
 The couch as now a much more epic color.
