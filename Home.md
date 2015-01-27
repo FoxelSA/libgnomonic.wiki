@@ -43,7 +43,7 @@ To clone the repository, use the command :
 
     $ git clone https://github.com/FoxelSA/libgnomonic.git --recursive
     $ cd libgnomonic
-    $ git checkout v0.3
+    $ git checkout v0.3.1
 
 To build sub-modules and binaries with make, use the command : 
 
