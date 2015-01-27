@@ -15,12 +15,12 @@ This page gives access to development history. It gives the added features docum
 **Beta 0.3 - Release 0.3 (master)**
 
 * [Home page of release 0.3 (v0.3)](Home_v0.3)
-* [Equirectangular to rectilinear projection](Equirectangular to rectilinear projection)
-* [Rectilinear to equirectangular projection](Rectilinear to equirectangular projection)
-* [Equirectangular mapping transformation](Equirectangular mapping transformation)
-* [Equirectangular mapping frame](Equirectangular mapping frame)
-* [Parallel processing](Parallel processing)
-* [Image memory format](Image memory format)
+* [Equirectangular to rectilinear projection](Equirectangular to rectilinear projection_v0.3)
+* [Rectilinear to equirectangular projection](Rectilinear to equirectangular projection_v0.3)
+* [Equirectangular mapping transformation](Equirectangular mapping transformation_v0.3)
+* [Equirectangular mapping frame](Equirectangular mapping frame_v0.3)
+* [Parallel processing](Parallel processing_v0.3)
+* [Image memory format](Image memory format_v0.3)
 
 **Beta 0.2 - Release 0.2 (v0.2)**
 
