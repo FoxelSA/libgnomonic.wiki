@@ -4,7 +4,7 @@ This page gives access to development history. It gives the added features docum
 
 **Beta 0.4 - Release 0.4 (master)**
 
-* [Home page of release 0.4 (v0.4)](Home_beta 0.4)
+* [Home page of release 0.4 (v0.4)](Home)
 * [Equirectangular to rectilinear projection](Equirectangular to rectilinear projection)
 * [Rectilinear to equirectangular projection](Rectilinear to equirectangular projection)
 * [Equirectangular mapping transformation](Equirectangular mapping transformation)
