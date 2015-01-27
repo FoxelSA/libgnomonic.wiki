@@ -9,19 +9,19 @@ The points that correspond to the input equirectangular mapping are placed in th
 To illustrate the results of linear transformations, we consider rotation transformations and the following mapping [_(copyright (c) Didier Mouron under CC BY-SA license)_](http://dreamsofmouron.com/) obtained using an [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) camera : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/image/release-v0_3/equirectangular.jpg?raw=true" height="256" width="512"> 
+<img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/image/release-v0_4/equirectangular.jpg?raw=true" height="256" width="512"> 
 </p>
 
 Considering and _azimuth (z)_ angle of _90_ degrees and an _elevation (y)_ angle of minus _90_ degrees, the following rotated equirectangular mapping is obtained : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/image/release-v0_3/rot-yz-equirectangular.jpg?raw=true" height="256" width="512"> 
+<img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/image/release-v0_4/rot-yz-equirectangular.jpg?raw=true" height="256" width="512"> 
 </p>
 
 The following equirectangular mapping is obtained considering an _elevation_ angle of minus _90_ degrees and a _roll (x)_ angle of _180_ degrees : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/image/release-v0_3/rot-xy-equirectangular.jpg?raw=true" height="256" width="512"> 
+<img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/image/release-v0_4/rot-xy-equirectangular.jpg?raw=true" height="256" width="512"> 
 </p>
 
 One has to keep in mind that such transformation on equirectangular mapping, even when considering high order interpolation schemes, affect the quality of the mapping. Large number of successive transformations can decrease the quality of the image.
