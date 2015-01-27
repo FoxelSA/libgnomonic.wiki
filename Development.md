@@ -2,6 +2,16 @@
 
 This page gives access to development history. It gives the added features documentation according to the beta version that implemented them. It also provides the preliminary documentation of non-released features.
 
+**Beta 0.4 - Release 0.4 (master)**
+
+* [Home page of release 0.4 (v0.4)](Home_beta 0.4)
+* [Equirectangular to rectilinear projection](Equirectangular to rectilinear projection_beta 0.4)
+* [Rectilinear to equirectangular projection](Rectilinear to equirectangular projection_beta 0.4)
+* [Equirectangular mapping transformation](Equirectangular mapping transformation_beta 0.4)
+* [Equirectangular mapping frame](Equirectangular mapping frame_beta 0.4)
+* [Parallel processing](Parallel processing_beta 0.4)
+* [Image memory format](Image memory format_beta 0.4)
+
 **Beta 0.3 - Release 0.3 (master)**
 
 * [Home page of release 0.3 (v0.3)](Home)
