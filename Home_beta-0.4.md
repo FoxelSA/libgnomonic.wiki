@@ -9,7 +9,7 @@ The following pages give access to the presentation of the main features impleme
 * [Equirectangular to rectilinear projection](Equirectangular to rectilinear projection_beta 0.4)
 * [Rectilinear to equirectangular projection](Rectilinear to equirectangular projection_beta 0.4)
 
-Each of the implemented projection feature comes with an algorithm that performs two dimenional points coordinates conversion from original mapping to the feature-computed one.
+Each of the implemented projection feature comes with an algorithm that performs two dimenional point coordinates conversion from original mapping to the feature-computed one.
 
 The library also allows to perform transformation on equirectangular mappings such as rotation. The following page gives a presentation of the transformation results : 
 
