@@ -22,6 +22,10 @@
 
 * [Image memory format](Image memory format)
 
+&nbsp; Section : Library usage
+
+ * [Library usage](Library usage)
+
 &nbsp; Development : logs
 
  * [Development logs](Development)
