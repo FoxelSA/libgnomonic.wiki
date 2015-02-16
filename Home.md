@@ -29,7 +29,7 @@ In order to fit the library and its sub-modules requirements, bitmap memory form
 
 ## Development
 
-The _libgnomonic_ current release is 0.4 (v0.4). The master branch contains the current beta version. Read the [development logs](Development) for more information and documentation about the current state of the master branch.
+The _libgnomonic_ current release is 0.4.1 (v0.4.1). The master branch contains the current beta version. Read the [development logs](Development) for more information and documentation about the current state of the master branch.
 
 ## Dependencies
 
@@ -45,7 +45,7 @@ To clone the repository, use the command :
 
     $ git clone https://github.com/FoxelSA/libgnomonic.git --recursive
     $ cd libgnomonic
-    $ git checkout v0.4
+    $ git checkout v0.4.1
 
 To build sub-modules and binaries with make, use the command : 
 
